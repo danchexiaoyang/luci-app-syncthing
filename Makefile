@@ -19,4 +19,4 @@ define Package/$(PKG_NAME)/conffiles
 /etc/config/syncthing
 endef
 
-$(eval $(call BuildPackage,$(PKG_NAME)))
+# call BuildPackage - OpenWrt buildroot signature
